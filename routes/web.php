@@ -8,5 +8,9 @@ Route::get('/', function () {
 
 
 Route::get('/schedule', function () {
-    return view('');
+    return view('schedule');
+});
+
+Route::get('/matrix', function () {
+    return view('matrix');
 });
